@@ -16,6 +16,6 @@ def get_users_store() -> list[User]:
     return _users
 
 
-@router.get("/", response_model=list[User])
+@router.get("", response_model=list[User])
 def get_all_users():
     return get_users_store()
